@@ -1,0 +1,16 @@
+services:
+  - type: worker
+    name: tgadopter-test
+    runtime: docker
+    region: singapore
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: BOT_TOKEN
+        sync: false
+      - key: FORK_URL
+        sync: false

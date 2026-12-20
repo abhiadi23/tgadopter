@@ -1,0 +1,6 @@
+target
+dist
+.git
+__pycache__
+*.session*
+downloads

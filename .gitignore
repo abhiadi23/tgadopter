@@ -1,0 +1,10 @@
+target
+Cargo.lock
+dist
+__pycache__
+*.so
+*.egg-info
+.pytest_cache
+*.session*
+downloads
+.env
