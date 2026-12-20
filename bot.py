@@ -37,7 +37,7 @@ async def fast(client, message):
     status = await message.reply("tgadoptor downloading...")
     t = time.monotonic()
     try:
-        path = await ad.download(src, OUT, conns=int(os.environ.get("CONNS", 8)))
+        path = await ad.download(src, out_dir=OUT, conns=int(os.environ.get("CONNS", 8)))
     except Exception as e:
         return await status.edit(f"failed: {e!r}")
     await status.edit(report("tgadoptor", path, time.monotonic() - t))
